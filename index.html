@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>雷电射击 · HTML5 Shoot'em Up</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0f1e'/%3E%3Cpath d='M18 3 7 18h7l-2 11 12-16h-7z' fill='%23ffd54f'/%3E%3C/svg%3E" />
+  <!-- v9：版本号 cache-busting，避免浏览器缓存旧版 JS/CSS 导致数值不一致 -->
+  <link rel="stylesheet" href="css/game.css?v=9" />
+</head>
+<body>
+  <div id="gameWrap">
+    <canvas id="gameCanvas" width="480" height="800"></canvas>
+
+    <!-- 主菜单（§3.1 / §SYS-001） -->
+    <div id="menuScreen" class="overlay">
+      <h1 class="title">⚡ 雷 电 射 击</h1>
+      <p id="highScoreText" class="highscore">最高分：0</p>
+      <button id="btnStart" class="btn primary">开始游戏</button>
+      <p id="controlsText" class="controls">WASD / 方向键：移动 · Space：射击 / 炸弹 · P / Esc：暂停</p>
+      <button id="btnSound" class="btn">🔊 声音：开</button>
+    </div>
+
+    <!-- 暂停（§SYS-003） -->
+    <div id="pauseScreen" class="overlay hidden">
+      <h2 class="title small">⏸ 已暂停</h2>
+      <button id="btnResume" class="btn primary">继续</button>
+    </div>
+
+    <!-- 结算（§PLY-005 / §BOS-004） -->
+    <div id="resultScreen" class="overlay hidden">
+      <h2 id="resultTitle" class="title small">游戏结束</h2>
+      <p id="resultScore" class="score">本局得分：0</p>
+      <p id="resultRecord" class="record"></p>
+      <p id="resultHigh" class="highscore">最高分：0</p>
+      <button id="btnRestart" class="btn primary">重新开始</button>
+      <button id="btnMenu" class="btn">返回菜单</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js?v=9"></script>
+</body>
+</html>

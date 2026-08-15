@@ -1,0 +1,16 @@
+{
+  "name": "raiden-game",
+  "version": "1.0.0",
+  "description": "HTML5 雷电风格纵向射击游戏（SDD 规格驱动开发）",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "start": "node server.js",
+    "serve": "node server.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1",
+    "vitest": "^3.2.4"
+  }
+}
